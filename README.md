@@ -12,6 +12,7 @@ MRP_MotorLib/
 ├── Inc/          # ヘッダファイル (.h)
 ├── Src/          # ソースファイル (.c)
 ├── examples/     # main.c 組み込み用サンプルコード
+├──LICENSE        #ライセンス(MIT License)
 └── README.md     # 本ドキュメント
 ```
 
@@ -370,3 +371,9 @@ void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)
 - **通信タイムアウト（ウォッチドッグ）**：`Motor_SetCommandTimeout()` 設定時、一定時間指令が途絶えると出力を 0 に落とします。
 - **ストール（拘束）検知**：`Motor_SetStallDetection()` 設定時、高出力のまま回転しない状態が続くとラッチ停止します（`Motor_ClearError()` または Disable で解除）。
 - **バンプレス復帰**：Disable → Enable 復帰時やモード切替時に、現在角度・現在速度を基準に PID をリセットして急発進を防ぎます。
+
+---
+
+## 6. ライセンス
+
+本ライブラリは **MIT License** のもとで公開されています。詳細は [LICENSE](./LICENSE) を参照してください。
